@@ -8,6 +8,7 @@ const config = require("./config");
 
 console.log("Agent Name:", config.agentName);
 console.log("Environment:", config.environment);
+console.log("Version: 1.1");
 
 const client = new AzureOpenAI({
   apiVersion: "2024-12-01-preview",
